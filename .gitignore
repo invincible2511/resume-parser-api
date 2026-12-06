@@ -100,3 +100,6 @@ generated/
 
 # Logs
 *.log
+
+# Local environment
+.env
